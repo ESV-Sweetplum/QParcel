@@ -38,7 +38,7 @@ end
 ---@param compFn fun(a: T, b: T): boolean A comparison function. Given two elements `a` and `b`, how should they be sorted?
 ---@return T[] sortedTbl A sorted table.
 function sort(tbl, compFn)
-    newTbl = table.duplicate(tbl)
+    local newTbl = table.duplicate(tbl)
     table.sort(newTbl, compFn)
     return newTbl
 end

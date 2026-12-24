@@ -1,5 +1,5 @@
-function compute.wrap(id, fn, ...)
-    local thread = compute.auxiliary.newEmptyThread(id)
+function compute.wrap(id, fn, sz, ...)
+    local thread = compute.auxiliary.newEmptyThread(id, sz)
     thread.id = id
     thread.cr = coroutine.create(fn)
     thread.args = table.pack(...)
